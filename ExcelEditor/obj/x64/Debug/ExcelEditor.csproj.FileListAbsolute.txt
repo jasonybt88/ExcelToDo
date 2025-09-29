@@ -1,0 +1,12 @@
+D:\003_DEV\ExcelEditor\ExcelEditor\bin\x64\Debug\ExcelEditor.exe.config
+D:\003_DEV\ExcelEditor\ExcelEditor\bin\x64\Debug\ExcelEditor.exe
+D:\003_DEV\ExcelEditor\ExcelEditor\bin\x64\Debug\ExcelEditor.pdb
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.csproj.AssemblyReference.cache
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.csproj.ResolveComReference.cache
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.Form1.resources
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.Properties.Resources.resources
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.csproj.GenerateResource.cache
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.csproj.CoreCompileInputs.cache
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.exe
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.pdb
+D:\003_DEV\ExcelEditor\ExcelEditor\obj\x64\Debug\ExcelEditor.exe.config
